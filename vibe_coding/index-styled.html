@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevFest 2026 — Milano</title>
+
+  <!-- Google Fonts from the DevFest 2026 design system (pure CSS, no JavaScript) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Red+Hat+Display:wght@600;700;800&family=Reddit+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block"
+    rel="stylesheet">
+
+  <!-- Native CSS stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="material-symbols-outlined brand-icon" aria-hidden="true">code</span>
+        <span class="brand-name">DevFest 2026</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a href="#programma">Programma</a>
+        <a href="#checklist-budget">Checklist e Budget</a>
+        <a href="#info">Informazioni</a>
+        <a href="#galleria">Evento</a>
+      </nav>
+
+      <span class="header-date">12 DIC 2026 · MILANO</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section with Local Background Image -->
+    <section class="hero">
+      <div class="container hero-content">
+        <span class="hero-badge">
+          <span class="material-symbols-outlined badge-icon" aria-hidden="true">location_on</span>
+          Sabato 12 dicembre 2026 — Milano
+        </span>
+
+        <div class="hero-text">
+          <h1>DevFest 2026</h1>
+          <p class="hero-subtitle">Una giornata dedicata al mondo della tecnologia</p>
+          <p class="hero-description">
+            Una giornata per scoprire nuove tecnologie, partecipare a workshop e incontrare altri sviluppatori.
+          </p>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#programma" class="btn btn-primary">Esplora il programma</a>
+          <a href="#checklist-budget" class="btn btn-secondary">
+            <span class="material-symbols-outlined btn-icon" aria-hidden="true">checklist</span>
+            <span>Vedi la checklist</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programma della giornata -->
+    <section id="programma" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">Agenda</span>
+        <h2>Programma della giornata</h2>
+      </div>
+
+      <div class="table-card">
+        <table class="schedule-table">
+          <thead>
+            <tr>
+              <th scope="col">Orario</th>
+              <th scope="col">Attività</th>
+              <th scope="col">Sala</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="time-cell">09:00</td>
+              <td class="activity-cell">Keynote di apertura</td>
+              <td class="room-cell">Main Stage</td>
+            </tr>
+            <tr>
+              <td class="time-cell">10:30</td>
+              <td class="activity-cell">Introduzione al web</td>
+              <td class="room-cell">Sala A</td>
+            </tr>
+            <tr>
+              <td class="time-cell">14:00</td>
+              <td class="activity-cell">Workshop di HTML</td>
+              <td class="room-cell">Sala B</td>
+            </tr>
+            <tr>
+              <td class="time-cell">16:00</td>
+              <td class="activity-cell">Intelligenza Artificiale</td>
+              <td class="room-cell">Main Stage</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Checklist e Budget -->
+    <section id="checklist-budget" class="section section-no-top container">
+      <div class="two-col-grid">
+        <!-- Checklist Card (pure HTML + CSS, no JavaScript) -->
+        <article class="card">
+          <header class="card-header">
+            <h2 class="card-title">La mia checklist</h2>
+            <span class="card-meta meta-cyan">2 / 4 completati</span>
+          </header>
+
+          <ul class="checklist">
+            <li class="checklist-row">
+              <span class="checklist-left">
+                <span class="check-indicator check-done" aria-hidden="true">
+                  <span class="material-symbols-outlined">check</span>
+                </span>
+                <span>Acquistare il biglietto</span>
+              </span>
+              <span class="status-badge status-done">Fatto</span>
+            </li>
+
+            <li class="checklist-row">
+              <span class="checklist-left">
+                <span class="check-indicator check-done" aria-hidden="true">
+                  <span class="material-symbols-outlined">check</span>
+                </span>
+                <span>Prenotare il treno</span>
+              </span>
+              <span class="status-badge status-done">Fatto</span>
+            </li>
+
+            <li class="checklist-row">
+              <span class="checklist-left">
+                <span class="check-indicator check-todo" aria-hidden="true"></span>
+                <span>Preparare il computer</span>
+              </span>
+              <span class="status-badge status-todo">Da fare</span>
+            </li>
+
+            <li class="checklist-row">
+              <span class="checklist-left">
+                <span class="check-indicator check-todo" aria-hidden="true"></span>
+                <span>Iscriversi al workshop</span>
+              </span>
+              <span class="status-badge status-todo">Da fare</span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Budget Card -->
+        <article class="card">
+          <header class="card-header">
+            <h2 class="card-title">Budget previsto</h2>
+            <span class="card-meta meta-coral">STIMA GIORNATA</span>
+          </header>
+
+          <div class="inner-table-card">
+            <table class="budget-table">
+              <thead>
+                <tr>
+                  <th scope="col">Descrizione</th>
+                  <th scope="col" class="align-right">Costo</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Biglietto evento</td>
+                  <td class="cost-cell align-right">35 €</td>
+                </tr>
+                <tr>
+                  <td>Trasporto</td>
+                  <td class="cost-cell align-right">20 €</td>
+                </tr>
+                <tr>
+                  <td>Pranzo</td>
+                  <td class="cost-cell align-right">15 €</td>
+                </tr>
+                <tr class="total-row">
+                  <th scope="row">Totale</th>
+                  <th class="total-cost align-right">70 €</th>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Informazioni utili -->
+    <section id="info" class="section section-no-top container">
+      <div class="section-header">
+        <span class="eyebrow">Dettagli pratici</span>
+        <h2>Informazioni utili</h2>
+      </div>
+
+      <div class="three-col-grid">
+        <article class="card">
+          <h3 class="info-card-title">Cosa portare</h3>
+          <ul class="icon-list">
+            <li>
+              <span class="material-symbols-outlined list-icon icon-cyan" aria-hidden="true">laptop_mac</span>
+              <span>Computer portatile</span>
+            </li>
+            <li>
+              <span class="material-symbols-outlined list-icon icon-cyan" aria-hidden="true">bolt</span>
+              <span>Caricabatterie</span>
+            </li>
+            <li>
+              <span class="material-symbols-outlined list-icon icon-cyan" aria-hidden="true">badge</span>
+              <span>Documento di identità</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 class="info-card-title">Argomenti della conferenza</h3>
+          <ul class="icon-list">
+            <li>
+              <span class="material-symbols-outlined list-icon icon-blue" aria-hidden="true">language</span>
+              <span>Web development</span>
+            </li>
+            <li>
+              <span class="material-symbols-outlined list-icon icon-blue" aria-hidden="true">neurology</span>
+              <span>Intelligenza artificiale</span>
+            </li>
+            <li>
+              <span class="material-symbols-outlined list-icon icon-blue" aria-hidden="true">shield_lock</span>
+              <span>Cybersecurity</span>
+            </li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <h3 class="info-card-title">Risorse per prepararsi</h3>
+          <div class="resource-links">
+            <a href="https://developer.mozilla.org/en-US/" target="_blank" rel="noopener noreferrer"
+              class="resource-link">
+              <span>MDN web docs</span>
+              <span class="material-symbols-outlined resource-arrow" aria-hidden="true">arrow_outward</span>
+            </a>
+            <a href="https://github.com/" target="_blank" rel="noopener noreferrer" class="resource-link">
+              <span>GitHub</span>
+              <span class="material-symbols-outlined resource-arrow" aria-hidden="true">arrow_outward</span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Immagini dell'evento (uses all 5 local event photos from index.html) -->
+    <section id="galleria" class="section section-no-top container">
+      <div class="section-header">
+        <span class="eyebrow">Atmosfera</span>
+        <h2>Immagini dell'evento</h2>
+      </div>
+
+      <!-- Featured Keynote Card (matches screen.png) -->
+      <article class="featured-card">
+        <img src="../webpage/img_up/keynote.jpg" alt="Keynote di apertura DevFest 2026" class="featured-image">
+        <div class="featured-body">
+          <span class="eyebrow eyebrow-coral">Main Stage · Keynote</span>
+          <h3 class="card-title">Incontri, talk e laboratori pratici</h3>
+          <p class="featured-description">
+            Dalla sessione di apertura sul Main Stage ai workshop pomeridiani, DevFest 2026 riunisce sviluppatori,
+            designer e ricercatori in un ambiente aperto allo scambio.
+          </p>
+        </div>
+      </article>
+
+      <!-- Additional Local Event Images from index.html -->
+      <div class="gallery-grid">
+        <figure class="gallery-card">
+          <img src="../webpage/img_up/laboratorio.jpg" alt="Laboratorio pratico DevFest 2026">
+          <figcaption class="gallery-caption">
+            <span class="eyebrow eyebrow-cyan">Sala B · Pratica</span>
+            <p>Laboratorio</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="../webpage/img_up/sala-conferenze.jpg" alt="Sala conferenze DevFest 2026">
+          <figcaption class="gallery-caption">
+            <span class="eyebrow eyebrow-cyan">Main Stage · Auditorium</span>
+            <p>Sala conferenze</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="../webpage/img_down/networking.jpg" alt="Momento di networking DevFest 2026">
+          <figcaption class="gallery-caption">
+            <span class="eyebrow eyebrow-cyan">Community · Incontri</span>
+            <p>Networking</p>
+          </figcaption>
+        </figure>
+
+        <figure class="gallery-card">
+          <img src="../webpage/img_down/workshop.jpg" alt="Workshop di HTML DevFest 2026">
+          <figcaption class="gallery-caption">
+            <span class="eyebrow eyebrow-cyan">Hands-on · HTML</span>
+            <p>Workshop</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-author">Pagina realizzata da Andrea Pavanello — 2026</p>
+      <p class="footer-note">Evento immaginario a scopo didattico. Illustrazioni generate con IA</p>
+    </div>
+  </footer>
+</body>
+
+</html>
